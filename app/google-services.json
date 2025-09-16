@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "847606080856",
+    "project_id": "donboscohealth-66565",
+    "storage_bucket": "donboscohealth-66565.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:847606080856:android:48a92bcb54bf74fc60712d",
+        "android_client_info": {
+          "package_name": "com.dbsnHealth"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDhFBuWzFe9zbyOEQRVMoa-fZpNWEDeYQk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,7 @@
+<resources>
+    <string name="type_message">Type a message</string>
+    <string name="send">Send</string>
+    <string name="attach">Attach</string>
+    <string name="ai_avatar">AI avatar</string>
+    <string name="user_avatar">User avatar</string>
+</resources>

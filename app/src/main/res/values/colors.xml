@@ -1,0 +1,22 @@
+<resources>
+    <!-- Backgrounds -->
+    <color name="chat_background">#F5F7FA</color>
+    <color name="outline">#E0E6F0</color>
+    <color name="transparent">#00000000</color>
+
+    <!-- Bubbles -->
+    <color name="ai_bubble">#FFFFFF</color>
+    <color name="user_bubble">#2E7DFF</color>
+
+    <!-- Text -->
+    <color name="black">#0A0A0A</color>
+    <color name="white">#FFFFFF</color>
+    <color name="white_60">#B3FFFFFF</color>
+    <color name="gray_600">#6B6B6B</color>
+
+    <!-- Primary accent -->
+    <color name="ai_primary">#2E7DFF</color>
+
+    <!-- Avatars -->
+    <color name="avatar_bg">#E1E8F5</color>
+</resources>

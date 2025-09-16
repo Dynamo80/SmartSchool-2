@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <!-- Map (OSMDroid) -->
+    <org.osmdroid.views.MapView
+        android:id="@+id/mapView"
+        android:layout_width="match_parent"
+        android:layout_height="200dp"
+        android:clickable="true" />
+
+    <!-- Selected Clinic Name -->
+    <TextView
+        android:id="@+id/selectedClinicName"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Tap a clinic on the map"
+        android:textSize="16sp"
+        android:paddingTop="8dp"
+        android:textStyle="bold" />
+
+    <!-- Date Input -->
+    <EditText
+        android:id="@+id/appointmentDate"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Select Date"
+        android:focusable="false"
+        android:inputType="none"
+        android:paddingTop="8dp" />
+
+    <!-- Time Input -->
+    <EditText
+        android:id="@+id/appointmentTime"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Select Time"
+        android:focusable="false"
+        android:inputType="none"
+        android:paddingTop="8dp" />
+
+</LinearLayout>
